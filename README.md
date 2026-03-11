@@ -16,25 +16,17 @@ Each prompt is documented with context, variables, and real output examples — 
 
 ```
 prompt-library/
-│
-├── product-management/
-│   ├── discovery/
-│   ├── prioritization/
-│   ├── roadmap/
-│   └── stakeholder-comms/
-│
 ├── growth-plg/
-│   ├── activation/
-│   ├── retention/
-│   ├── experimentation/
-│   └── onboarding/
-│
-├── ai-workflows/
-│   ├── research-synthesis/
-│   ├── writing-polish/
-│   └── data-analysis/
-│
-└── templates/
+│   └── experimentation/
+│       └── opportunity-framer.md          ← NOVO
+├── product-management/
+│   ├── prioritization/
+│   │   └── prioritization-scorer.md       ← NOVO
+│   └── discovery/
+│       └── backlog-analyst.md             ← NOVO
+└── ai-workflows/
+    └── data-analysis/
+        └── supabase-rls-generator.md      ← NOVO
     └── prompt-template.md
 ```
 
