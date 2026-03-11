@@ -46,7 +46,7 @@ prompt-library/
 
 | Prompt | Category | Use case |
 |--------|----------|----------|
-| [Opportunity Framer & Prioritizer](./growth-plg/experimentation/opportunity-framer-prioritizer.md) | Growth / PLG | Structure a problem and score a hypothesis |
+| [Opportunity Framer & Prioritizer](https://growthnote.lovable.app) | Growth / PLG | Structure a problem and score a hypothesis |
 
 ---
 
